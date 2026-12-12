@@ -1,0 +1,339 @@
+{
+  "model_provenance": "synthetic",
+  "truth": "data/demo/truth.csv",
+  "experiments": {
+    "full": {
+      "n_truth": 240,
+      "matched": 240,
+      "unmatched_incidents": 0,
+      "metrics": {
+        "A_signatures": {
+          "precision": 0.6901408450704225,
+          "recall": 0.6621621621621622,
+          "f1": 0.6758620689655173,
+          "pr_auc": 0.7663288288288288,
+          "roc_auc": 0.8086942364050799,
+          "fpr": 0.13253012048192772,
+          "tn": 144,
+          "fp": 22,
+          "fn": 25,
+          "tp": 49
+        },
+        "B_ML": {
+          "precision": 0.8823529411764706,
+          "recall": 0.8108108108108109,
+          "f1": 0.8450704225352113,
+          "pr_auc": 0.9438004629199818,
+          "roc_auc": 0.9707749918593291,
+          "fpr": 0.04819277108433735,
+          "tn": 158,
+          "fp": 8,
+          "fn": 14,
+          "tp": 60
+        },
+        "C_static": {
+          "precision": 0.8933333333333333,
+          "recall": 0.9054054054054054,
+          "f1": 0.8993288590604027,
+          "pr_auc": 0.9612424066573266,
+          "roc_auc": 0.9794041028980787,
+          "fpr": 0.04819277108433735,
+          "tn": 158,
+          "fp": 8,
+          "fn": 7,
+          "tp": 67
+        },
+        "D_agentic": {
+          "precision": 0.88,
+          "recall": 0.8918918918918919,
+          "f1": 0.8859060402684564,
+          "pr_auc": 0.9655010577911642,
+          "roc_auc": 0.9797297297297296,
+          "fpr": 0.05421686746987952,
+          "tn": 157,
+          "fp": 9,
+          "fn": 8,
+          "tp": 66
+        }
+      },
+      "raw_signals": 196,
+      "final_alerts": 75,
+      "review_queue": 40,
+      "arr_alert_only": 0.6173469387755102,
+      "arr_including_review": 0.41326530612244894,
+      "investigation_iterations": 98,
+      "elapsed_seconds": 0.8642,
+      "sources": [
+        "suricata",
+        "zeek"
+      ],
+      "engine": "python"
+    },
+    "without_suricata": {
+      "n_truth": 240,
+      "matched": 240,
+      "unmatched_incidents": 0,
+      "metrics": {
+        "A_signatures": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "pr_auc": 0.30833333333333335,
+          "roc_auc": 0.5,
+          "fpr": 0.0,
+          "tn": 166,
+          "fp": 0,
+          "fn": 74,
+          "tp": 0
+        },
+        "B_ML": {
+          "precision": 0.8823529411764706,
+          "recall": 0.8108108108108109,
+          "f1": 0.8450704225352113,
+          "pr_auc": 0.9438004629199818,
+          "roc_auc": 0.9707749918593291,
+          "fpr": 0.04819277108433735,
+          "tn": 158,
+          "fp": 8,
+          "fn": 14,
+          "tp": 60
+        },
+        "C_static": {
+          "precision": 0.8955223880597015,
+          "recall": 0.8108108108108109,
+          "f1": 0.851063829787234,
+          "pr_auc": 0.9160048948364828,
+          "roc_auc": 0.9480625203516769,
+          "fpr": 0.04216867469879518,
+          "tn": 159,
+          "fp": 7,
+          "fn": 14,
+          "tp": 60
+        },
+        "D_agentic": {
+          "precision": 0.8840579710144928,
+          "recall": 0.8243243243243243,
+          "f1": 0.8531468531468531,
+          "pr_auc": 0.9242739663396341,
+          "roc_auc": 0.9490801042005861,
+          "fpr": 0.04819277108433735,
+          "tn": 158,
+          "fp": 8,
+          "fn": 13,
+          "tp": 61
+        }
+      },
+      "raw_signals": 125,
+      "final_alerts": 69,
+      "review_queue": 21,
+      "arr_alert_only": 0.44799999999999995,
+      "arr_including_review": 0.28,
+      "investigation_iterations": 62,
+      "elapsed_seconds": 0.6601,
+      "sources": [
+        "zeek"
+      ],
+      "engine": "python"
+    },
+    "without_zeek": {
+      "n_truth": 240,
+      "matched": 71,
+      "unmatched_incidents": 0,
+      "metrics": {
+        "A_signatures": {
+          "precision": 0.6901408450704225,
+          "recall": 0.6621621621621622,
+          "f1": 0.6758620689655173,
+          "pr_auc": 0.7663288288288288,
+          "roc_auc": 0.8086942364050799,
+          "fpr": 0.13253012048192772,
+          "tn": 144,
+          "fp": 22,
+          "fn": 25,
+          "tp": 49
+        },
+        "B_ML": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "pr_auc": 0.30833333333333335,
+          "roc_auc": 0.5,
+          "fpr": 0.0,
+          "tn": 166,
+          "fp": 0,
+          "fn": 74,
+          "tp": 0
+        },
+        "C_static": {
+          "precision": 1.0,
+          "recall": 0.6621621621621622,
+          "f1": 0.7967479674796748,
+          "pr_auc": 0.7663288288288288,
+          "roc_auc": 0.8086942364050799,
+          "fpr": 0.0,
+          "tn": 166,
+          "fp": 0,
+          "fn": 25,
+          "tp": 49
+        },
+        "D_agentic": {
+          "precision": 1.0,
+          "recall": 0.6621621621621622,
+          "f1": 0.7967479674796748,
+          "pr_auc": 0.7663288288288288,
+          "roc_auc": 0.8086942364050799,
+          "fpr": 0.0,
+          "tn": 166,
+          "fp": 0,
+          "fn": 25,
+          "tp": 49
+        }
+      },
+      "raw_signals": 71,
+      "final_alerts": 49,
+      "review_queue": 22,
+      "arr_alert_only": 0.3098591549295775,
+      "arr_including_review": 0.0,
+      "investigation_iterations": 142,
+      "elapsed_seconds": 0.0665,
+      "sources": [
+        "suricata"
+      ],
+      "engine": "python"
+    },
+    "window_1s": {
+      "n_truth": 240,
+      "matched": 240,
+      "unmatched_incidents": 71,
+      "metrics": {
+        "A_signatures": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "pr_auc": 0.30833333333333335,
+          "roc_auc": 0.5,
+          "fpr": 0.0,
+          "tn": 166,
+          "fp": 0,
+          "fn": 74,
+          "tp": 0
+        },
+        "B_ML": {
+          "precision": 0.8823529411764706,
+          "recall": 0.8108108108108109,
+          "f1": 0.8450704225352113,
+          "pr_auc": 0.9438004629199818,
+          "roc_auc": 0.9707749918593291,
+          "fpr": 0.04819277108433735,
+          "tn": 158,
+          "fp": 8,
+          "fn": 14,
+          "tp": 60
+        },
+        "C_static": {
+          "precision": 0.8955223880597015,
+          "recall": 0.8108108108108109,
+          "f1": 0.851063829787234,
+          "pr_auc": 0.9160048948364828,
+          "roc_auc": 0.9480625203516769,
+          "fpr": 0.04216867469879518,
+          "tn": 159,
+          "fp": 7,
+          "fn": 14,
+          "tp": 60
+        },
+        "D_agentic": {
+          "precision": 0.8840579710144928,
+          "recall": 0.8243243243243243,
+          "f1": 0.8531468531468531,
+          "pr_auc": 0.9242739663396341,
+          "roc_auc": 0.9490801042005861,
+          "fpr": 0.04819277108433735,
+          "tn": 158,
+          "fp": 8,
+          "fn": 13,
+          "tp": 61
+        }
+      },
+      "raw_signals": 196,
+      "final_alerts": 118,
+      "review_queue": 43,
+      "arr_alert_only": 0.3979591836734694,
+      "arr_including_review": 0.1785714285714286,
+      "investigation_iterations": 62,
+      "elapsed_seconds": 0.9627,
+      "sources": [
+        "suricata",
+        "zeek"
+      ],
+      "engine": "python"
+    },
+    "window_60s": {
+      "n_truth": 240,
+      "matched": 240,
+      "unmatched_incidents": 0,
+      "metrics": {
+        "A_signatures": {
+          "precision": 0.6901408450704225,
+          "recall": 0.6621621621621622,
+          "f1": 0.6758620689655173,
+          "pr_auc": 0.7663288288288288,
+          "roc_auc": 0.8086942364050799,
+          "fpr": 0.13253012048192772,
+          "tn": 144,
+          "fp": 22,
+          "fn": 25,
+          "tp": 49
+        },
+        "B_ML": {
+          "precision": 0.8823529411764706,
+          "recall": 0.8108108108108109,
+          "f1": 0.8450704225352113,
+          "pr_auc": 0.9438004629199818,
+          "roc_auc": 0.9707749918593291,
+          "fpr": 0.04819277108433735,
+          "tn": 158,
+          "fp": 8,
+          "fn": 14,
+          "tp": 60
+        },
+        "C_static": {
+          "precision": 0.8933333333333333,
+          "recall": 0.9054054054054054,
+          "f1": 0.8993288590604027,
+          "pr_auc": 0.9612424066573266,
+          "roc_auc": 0.9794041028980787,
+          "fpr": 0.04819277108433735,
+          "tn": 158,
+          "fp": 8,
+          "fn": 7,
+          "tp": 67
+        },
+        "D_agentic": {
+          "precision": 0.88,
+          "recall": 0.8918918918918919,
+          "f1": 0.8859060402684564,
+          "pr_auc": 0.9655010577911642,
+          "roc_auc": 0.9797297297297296,
+          "fpr": 0.05421686746987952,
+          "tn": 157,
+          "fp": 9,
+          "fn": 8,
+          "tp": 66
+        }
+      },
+      "raw_signals": 196,
+      "final_alerts": 75,
+      "review_queue": 40,
+      "arr_alert_only": 0.6173469387755102,
+      "arr_including_review": 0.41326530612244894,
+      "investigation_iterations": 98,
+      "elapsed_seconds": 0.9202,
+      "sources": [
+        "suricata",
+        "zeek"
+      ],
+      "engine": "python"
+    }
+  }
+}

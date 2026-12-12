@@ -1,0 +1,7 @@
+-r requirements.txt
+langgraph>=0.2,<2
+xgboost>=2,<4
+shap>=0.45,<1
+networkx>=3.2,<4
+jupyterlab>=4,<5
+pytest>=8,<10
